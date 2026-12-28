@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- Deddy ST — logo aplikasi & web. Monogram "D" obsidian dengan garis reli emas. -->
+  <defs>
+    <linearGradient id="dstGold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F5C970"/>
+      <stop offset="55%" stop-color="#EAB354"/>
+      <stop offset="100%" stop-color="#D99B38"/>
+    </linearGradient>
+    <radialGradient id="dstGlow" cx="72%" cy="34%" r="52%">
+      <stop offset="0%" stop-color="#EAB354" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0B0B0D" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="dstGlyph" x1="146" y1="346" x2="310" y2="182" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F5C970"/>
+      <stop offset="60%" stop-color="#EAB354"/>
+      <stop offset="100%" stop-color="#D99B38"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="512" height="512" rx="112" fill="#0B0B0D"/>
+  <rect width="512" height="512" rx="112" fill="url(#dstGlow)"/>
+  <rect x="64" y="64" width="384" height="384" rx="88" fill="#121215" stroke="url(#dstGold)" stroke-width="20"/>
+
+  <!-- Monogram D: batang + mangkuk -->
+  <g fill="url(#dstGlyph)">
+    <rect x="146" y="166" width="48" height="180" rx="18"/>
+    <path d="M 194,166 A 90,90 0 0 1 194,346 L 194,302 A 46,46 0 0 0 194,210 Z"/>
+  </g>
+
+  <!-- Garis reli menembus keluar dari D + titik emas -->
+  <path d="M 170,308 L 294,198" fill="none" stroke="url(#dstGlyph)" stroke-width="26" stroke-linecap="round"/>
+  <circle cx="294" cy="198" r="16" fill="#F5C970"/>
+</svg>

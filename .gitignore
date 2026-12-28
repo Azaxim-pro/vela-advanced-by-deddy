@@ -1,0 +1,16 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# PWA icons are generated at build time (npm run build / bun run build)
+# by scripts/generate-pwa-icons.mjs — no binary files in git needed.
+public/pwa-192x192.png
+public/pwa-512x512.png
+public/pwa-maskable-512x512.png
+public/apple-touch-icon.png
+dev-dist/

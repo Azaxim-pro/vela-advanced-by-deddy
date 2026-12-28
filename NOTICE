@@ -1,0 +1,20 @@
+Deddy Super Terminal — Notices
+
+This product embeds Vela(TM) (@luxalgo/vela) by LuxAlgo as its chart engine
+("Vela Engine").
+
+Vela is licensed under the Apache License, Version 2.0 (see the LICENSE of the
+upstream project at https://github.com/LuxAlgo/Vela). The Vela chart's
+attribution watermark (the Vela logomark linking to https://velacharts.dev)
+is kept visible in the bottom-left corner of every chart, as required by the
+Vela NOTICE file (Apache-2.0 §4(d)).
+
+The bundled market-data providers (Binance, Coinbase Exchange, Hyperliquid)
+query the public, keyless APIs of those venues; venue names and trademarks
+belong to their respective owners. Financial-reference data bridged through
+the "DEDDY" provider is supplied by the public APIs credited in the terminal's
+asset catalog (OKX, Bybit, Kraken, Gate.io, Bitget, KuCoin, CoinGecko,
+Frankfurter/ECB, fawazahmed0 currency-api, and others).
+
+Pine Script® is a trademark of TradingView, Inc. No Pine Script engine ships
+with this repository.
